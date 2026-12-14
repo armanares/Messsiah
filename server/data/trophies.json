@@ -1,0 +1,14 @@
+[
+  {"name":"La Liga","count":10,"club":"Barcelona","years":"2005, 2006, 2009, 2010, 2011, 2013, 2015, 2016, 2018, 2019","source":"https://www.fcbarcelona.com/en/card/2214377/leo-messi"},
+  {"name":"UEFA Champions League","count":4,"club":"Barcelona","years":"2006, 2009, 2011, 2015","source":"https://www.uefa.com/uefachampionsleague/"},
+  {"name":"Copa del Rey","count":7,"club":"Barcelona","years":"2009, 2012, 2015, 2016, 2017, 2018, 2021","source":"https://www.fcbarcelona.com/"},
+  {"name":"Ligue 1","count":2,"club":"PSG","years":"2022, 2023","source":"https://en.psg.fr/"},
+  {"name":"Trophée des Champions","count":1,"club":"PSG","years":"2022","source":"https://en.psg.fr/"},
+  {"name":"Leagues Cup","count":1,"club":"Inter Miami","years":"2023","source":"https://www.leaguescup.com/"},
+  {"name":"Supporters' Shield","count":1,"club":"Inter Miami","years":"2024","source":"https://www.mlssoccer.com/"},
+  {"name":"MLS Cup","count":1,"club":"Inter Miami","years":"2025","source":"https://www.mlssoccer.com/"},
+  {"name":"World Cup","count":1,"club":"Argentina","years":"2022","source":"https://www.fifa.com/"},
+  {"name":"Copa América","count":2,"club":"Argentina","years":"2021, 2024","source":"https://copaamerica.com/"},
+  {"name":"Finalissima","count":1,"club":"Argentina","years":"2022","source":"https://www.uefa.com/"},
+  {"name":"Olympic Gold","count":1,"club":"Argentina","years":"2008","source":"https://olympics.com/"}
+]
